@@ -1,4 +1,9 @@
-RoadMap des modifications à apporter sur Mafia2-Online :
+RoadMap des modifications à apporter sur Mafia2-Online :+1: 
+
+### Launcher
+
+* Débugger l'auto-updater
+* Mettre en place l'auto patch du jeu
 
 ### Client
 
