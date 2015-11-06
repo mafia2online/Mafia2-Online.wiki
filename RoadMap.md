@@ -9,6 +9,7 @@ RoadMap des modifications à apporter sur Mafia2-Online :
 
 * Ajouter de nouveaux events (onResourceLoad, onResourceUnload)
 * Implémenter un module MySQL
+* Implémenter un module JSON
 
 
 ### Wiki
