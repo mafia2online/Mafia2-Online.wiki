@@ -13,6 +13,7 @@ RoadMap des modifications à apporter sur Mafia2-Online :+1:
 
 ### Server
 
+* Ajouter la gestion des paramètres (-p(--port) -s(--slots))
 * Ajouter de nouveaux events (onResourceLoad, onResourceUnload)
 * Implémenter un module MySQL
 * Implémenter un module JSON
