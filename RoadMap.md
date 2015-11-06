@@ -8,6 +8,7 @@ RoadMap des modifications à apporter sur Mafia2-Online :+1:
 ### Client
 
 * Ajouter le support de la version Steam ET "Cracked"
+* Ajouter la détection des touches du clavier et les synchroniser
 * Ajouter la synchronisation des différents éléments du personnage
 * Ajouter la synchronisation des différents éléments d'un véhicule
 
