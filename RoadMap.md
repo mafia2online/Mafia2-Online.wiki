@@ -17,7 +17,7 @@ RoadMap des modifications à apporter sur Mafia2-Online :+1:
 ### Server
 
 * Add command line (-p(--port) -s(--slots))
-* Add new events (onResourceLoad, onResourceUnload)
+* Add new events (onResourceLoad, onResourceUnload, onClientTakeScreenshot)
 * Implement MySQL functions
 * Implement JSON functions
 
