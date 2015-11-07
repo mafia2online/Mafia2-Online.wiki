@@ -10,6 +10,7 @@ RoadMap des modifications à apporter sur Mafia2-Online :+1:
 
 * Fix support for both "cracked" and steam version
 * Add keyboard detection and sync
+* Fix car's color sync
 * Fix sync of ped parts
 * Fix sync of car parts
 
