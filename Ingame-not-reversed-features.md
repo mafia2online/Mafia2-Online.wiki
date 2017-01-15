@@ -26,7 +26,7 @@
  * ability to controll phone animation (and disabling text)
  * ability to give and take back car lockpicks
  * camera controls (and free cam (see .exe file below))
- * ability to set texts in mission targets (see screenshot below)
+ * ability to set texts in mission targets (see screenshot below) -- **DONE**
 
 # fantastic
  * reverse proper single-player winter (this winter is not original winter)
