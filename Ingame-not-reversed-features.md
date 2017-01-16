@@ -27,6 +27,7 @@
  * ability to give and take back car lockpicks
  * camera controls (and free cam (see .exe file below))
  * ability to set texts in mission targets (see screenshot below) -- **DONE**
+ * ability to force player walk style (maybe not needed considering new sync)
 
 # fantastic
  * reverse proper single-player winter (this winter is not original winter)
