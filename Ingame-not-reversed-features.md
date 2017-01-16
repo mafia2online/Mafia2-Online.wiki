@@ -12,7 +12,7 @@
 # peds
  * ability to freeze
  * ability to make godlike
- * ability to cmd walk em
+ * ability to cmd walk em -- **DONE**
  * ability to apply animations
  * ability to give weapons -- **DONE**
  * abiltiy to force aim at, and shoot at -- **DONE**
