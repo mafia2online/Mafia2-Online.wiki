@@ -14,8 +14,8 @@
  * ability to make godlike
  * ability to cmd walk em
  * ability to apply animations
- * ability to give weapons
- * abiltiy to force aim at, and shoot at
+ * ability to give weapons -- **DONE**
+ * abiltiy to force aim at, and shoot at -- **DONE**
 
 # other
  * ability to listen garage doors openc/close events
