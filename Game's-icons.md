@@ -12,16 +12,12 @@ List of available icons :
 
 To activate : 
 
-`CVector3 *pos;`
-
-`CCore::Instance()->GetPlayerManager()->GetLocalPlayer()->GetPosition(pos);`
-
-`pos->fZ += 2.0;`
-
-`CLua::Execute("game.sds:ActivateStreamMapLine(\"load_test\")");`
-
-`CLua::Execute("icon = game.entitywrapper:GetEntityByName(\"RTR_POUTA1_00\")");`
-
-`CLua::Execute("icon:Activate()");`
-
-`CLua::Executef("icon:SetPos(Math:newVector(%f, %f, %f))", pos->fX, pos->fY, pos->fZ);`
+```cpp
+    CVector3 *pos;
+    CCore::Instance()->GetPlayerManager()->GetLocalPlayer()->GetPosition(pos);
+    pos->fZ += 2.0;
+    CLua::Execute("game.sds:ActivateStreamMapLine(\"load_test\")");
+    CLua::Execute("icon = game.entitywrapper:GetEntityByName(\"RTR_POUTA1_00\")");
+    CLua::Execute("icon:Activate()");
+    CLua::Executef("icon:SetPos(Math:newVector(%f, %f, %f))", pos->fX, pos->fY, pos->fZ);
+```
