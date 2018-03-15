@@ -1,6 +1,6 @@
 # vehicles
- * lock/unlock doors on vehicles
- * option to disable glass breaking (while braking in the car)
+ * lock/unlock doors on vehicles -- **DONE**
+ * option to disable glass breaking (while braking in the car) -- **DONE**
  * add more the 1 passanger to car
  * separate passanger enter key from driver enter
  * try to disable move-to driver on driver exit
